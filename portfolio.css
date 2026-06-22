@@ -1,0 +1,113 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #f0e4ff, #d8b4fe); /* light purple */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header Navigation */
+header {
+  width: 100%;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 15px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+nav a.active {
+  color: #8b5cf6;
+}
+
+/* Main Content */
+.container {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px;
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  margin-top: 40px;
+}
+
+.left {
+  max-width: 55%;
+}
+
+.left h2 {
+  font-weight: 400;
+}
+
+.left h1 {
+  margin: 10px 0 0 0;
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.left h1 span {
+  color: #8b5cf6; /* purple */
+}
+
+.left p {
+  margin: 20px 0;
+  color: #6b7280;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.buttons .contact {
+  background-color: #000;
+  color: white;
+}
+
+.buttons .projects {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.right {
+  flex-shrink: 0;
+}
+
+.profile-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 2px solid #8b5cf6;
+  object-fit: cover;
+}
+
+/* Emoji Wave Size */
+.emoji-wave {
+  font-size: 20px;
+}

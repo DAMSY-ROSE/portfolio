@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Damsy Rose - Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #d8b4fe, #a78bfa);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: white;
+      border-radius: 12px;
+      padding: 40px;
+      width: 90%;
+      max-width: 1000px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .left {
+      max-width: 55%;
+    }
+
+    .left h2 {
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .left h1 {
+      margin: 10px 0 0 0;
+      font-size: 48px;
+      font-weight: 900;
+    }
+
+    .left h1 span {
+      color: #8b5cf6; /* purple */
+    }
+
+    .left p {
+      margin: 20px 0;
+      color: #6b7280;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .buttons button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .buttons .contact {
+      background-color: #000;
+      color: white;
+    }
+
+    .buttons .projects {
+      background-color: #f3f4f6;
+      color: #111827;
+    }
+
+    .right {
+      flex-shrink: 0;
+    }
+
+    .profile-img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      border: 2px solid #e0e0e0;
+      object-fit: cover;
+    }
+
+    nav {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+
+    .nav-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #4b5563;
+      font-weight: 500;
+    }
+
+    .nav-links a.active {
+      color: #8b5cf6;
+    }
+
+    .emoji-wave {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div><strong>DamsyDEZ.</strong></div>
+  </nav>
+
+  <div class="nav-links">
+    <a href="#" class="active">Home</a>
+    <a href="#">Projects</a>
+    <a href="#">About</a>
+  </div>
+
+  <div class="container">
+    <div class="left">
+      <h2>Hey, I'm Damsy <span class="emoji-wave">👋🏼</span></h2>
+      <h1><span>Front</span>end<br>Developer</h1>
+      <p>I’m a frontend developer based in Italy. I’ll help you build beautiful websites your users will love.</p>
+      <div class="buttons">
+        <button class="contact">Get in Touch</button>
+        <button class="projects">Browse Projects</button>
+      </div>
+    </div>
+    <div class="right">
+      <your-image.jpg>
+      <img src="your-image.jpg" alt="Damsy Rose" class="profile-img">
+    </div>
+  </div>
+</body>
+</html>
